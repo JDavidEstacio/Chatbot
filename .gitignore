@@ -1,0 +1,19 @@
+# Ignorar dependencias
+node_modules/
+
+# Variables privadas y configuración
+.env
+
+# Archivos temporales
+*.log
+*.tmp
+npm-debug.log*
+package-lock.json
+
+# Configuración de IDE
+.vscode/
+.idea/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
